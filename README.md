@@ -3,7 +3,7 @@
 # Hi, I'm Nikolai Shchukin 👋
 
 **Rust • Python • DevOps & Linux**  
-Building fast CLI tools, automation, and local AI workflows — based in Finland
+Building fast CLI tools, automation, and local AI workflows — based in Finland    
 *Open to **DevOps / Platform / Backend** intern & junior roles (remote or Finland)*
 
 [![GitHub](https://img.shields.io/badge/GitHub-mefiance-181717?style=flat-square&logo=github)](https://github.com/mefiance)
