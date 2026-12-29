@@ -31,6 +31,7 @@ Building fast CLI tools, automation, and local AI workflows — based in Finland
 | :--- | :--- | :--- |
 | [**RLA — Rust Log Analyser**](https://github.com/mefiance/Rust-Log-Analyser) | `Rust` | Fast, multithreaded DevOps log interpreter for Docker, k3s/Kubernetes, Linux (`systemd`/`journalctl`/`dmesg`), Git, and Terraform/OpenTofu — turns noisy logs into plain-English root causes, common fixes, timelines, and structured JSON. Cross-platform (Windows, Linux, macOS). |
 | [**Pygmy**](https://github.com/mefiance/junction2026) | `Python` · `Edge AI` | Junction 2026 edge-AI conservation node on Arduino Q built to detect and help protect endangered bird species and their habitats. |
+| [**Crypto**](https://github.com/mefiance/crypto) | `Python` `PostgreSQL` `k3s` `Helm` `Terraform` `ArgoCD` `Grafana` | Sandbox student project. WebSocket broadcasts current prices of BTC, ETH, SOL, their correlation, deviation and anomalies in pricing. |
 
 ---
 
